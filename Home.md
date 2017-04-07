@@ -1,4 +1,4 @@
-## Welcome
+## WIKI! 
 
 Solusi Banned IP dengan data seluler. ada di issue > https://github.com/mrafiqiliputo/Apkmining/issues/8
 
