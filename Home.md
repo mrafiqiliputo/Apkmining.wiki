@@ -15,3 +15,15 @@ Solusi Banned IP dengan data seluler. Solusi dari issue > https://github.com/mra
 
 > Follow IG: @mvikaputrap
 
+<hr>
+Other solution >>
+
+- Download app 4G LTE Only Mode Switch https://play.google.com/store/apps/details?id=switchmode.lteonly.lteonlyswitch
+- Matikan radio
+- Tunggu sampe "Tidak Ada Layanan" di sinyal
+- Hidupkan radio lagi
+- Bakal muncul ISP dan koneksi internet lagi
+- Lanjut nambang
+
+Follow IG: http://instagram.com/mvikaputrap/
+
